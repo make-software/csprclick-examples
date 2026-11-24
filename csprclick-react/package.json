@@ -12,9 +12,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@make-software/cspr-design": "^2.0.4",
-    "@make-software/csprclick-core-types": "^2.1.0",
-    "casper-js-sdk": "5.0.12",
+    "@make-software/cspr-design": "^2.0.6",
+    "@make-software/csprclick-core-types": "^2.2.0",
+    "casper-js-sdk": "5.3.1",
     "prismjs": "^1.30.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
