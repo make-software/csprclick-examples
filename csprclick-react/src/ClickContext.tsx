@@ -84,7 +84,7 @@ export const ClickProvider: React.FC<{ children: ReactNode }> = ({ children }) =
 
     if (!document.querySelector('script#csprclick-client')) {
       const script = document.createElement('script');
-      script.src = 'https://cdn.cspr.click/ui/v2.1.0/csprclick-client-2.1.0.js';
+      script.src = 'https://cdn.cspr.click/ui/v2.2.0/csprclick-client-2.2.0.js';
       script.async = true;
       script.id = 'csprclick-client';
       document.head.appendChild(script);
